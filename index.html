@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aline Araújo | Psicóloga em São José dos Campos e online</title>
+<meta name="claude:search" content="Landing page de uma psicóloga clínica, com apresentação, temas atendidos, psicoterapia, consultório, perguntas frequentes e contato por WhatsApp.">
+<meta name="description" content="Aline Araújo, psicóloga clínica (CRP 06/202804). Psicoterapia para mulheres em São José dos Campos e online.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f8f9f4">
+<link rel="preload" as="image" href="images/foto-topo.webp">
+<link rel="preload" as="font" type="font/woff2" href="images/titulo.woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+@font-face{font-family:T;src:url(images/titulo.woff2) format("woff2");font-display:swap}
+@font-face{font-family:M;src:url(images/m400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:M;src:url(images/m500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:M;src:url(images/m600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--blue:#6b88c2;--off:#f8f9f4;--ink:#4d4d4d;--gold:#b5a45c;
+--goldg:linear-gradient(100deg,#b9a24e 0%,#ece77f 45%,#b9a24e 75%,#ece77f 100%);
+--goldt:linear-gradient(100deg,#b9a24e,#b5a45c 60%,#b9a24e);
+--serif:T,"Cormorant Garamond",Georgia,serif;--sans:M,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-size:16px;line-height:1.75;color:var(--ink);background:var(--off);overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px;width:100%}
+section[id]{scroll-margin-top:92px}
+.h{font-family:var(--serif);font-weight:400;color:var(--blue);line-height:1.12;text-wrap:balance}
+.h1{font-size:clamp(40px,4.9vw,66px)}
+.h2{font-size:clamp(34px,4.2vw,54px)}
+.gold{background:var(--goldt);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+h1 .gold{display:block}
+p,li,summary{text-wrap:pretty}
+.eyebrow{font-size:11.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--blue);margin-bottom:20px;display:flex;align-items:center;gap:12px}
+.lead{font-size:17px;max-width:56ch}
+.btn,.pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;text-align:center;line-height:1.3;border-radius:999px;padding:13px 24px;transition:transform .25s,filter .25s}
+.btn{background:var(--blue);color:var(--off);border:1px solid var(--blue);outline:1px solid var(--gold);outline-offset:3px}
+.btn:hover,.pill:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.btn-gold{background:var(--goldg);background-size:200% 100%;color:var(--ink);border-color:transparent;outline:0}
+.btn:focus-visible,.pill:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.pill{background:var(--blue);color:var(--off);padding:10px 18px;font-size:10px}
+.btn svg{width:15px;height:15px;flex:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(181,164,92,.7)}70%{box-shadow:0 0 0 16px rgba(181,164,92,0)}100%{box-shadow:0 0 0 0 rgba(181,164,92,0)}}
+.pulse{animation:pulse 2.4s ease-out infinite}
+.top{position:sticky;top:0;z-index:50;background:var(--off);border-bottom:1px solid var(--gold)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:92px;gap:16px}
+.top img{width:260px}
+/* topo */
+.hero{overflow:hidden;padding-top:24px}
+.hero-grid{display:flex;flex-direction:column;align-items:center;--pw:clamp(400px,calc((100svh - 92px)*.62),560px)}
+.hero-photo{order:-1;position:relative;width:var(--pw);max-width:100%}
+.hero-photo img{width:100%}
+.hero-photo::after{content:"";position:absolute;left:-2px;right:-2px;bottom:-1px;top:40%;background:linear-gradient(180deg,rgba(248,249,244,0) 0%,rgba(248,249,244,.86) 27%,var(--off) 44%)}
+.hero-copy{position:relative;z-index:3;text-align:center;max-width:920px;margin-top:calc(var(--pw)*-.54);padding-bottom:52px}
+.hero-copy .eyebrow{justify-content:center}
+.hero-copy .h1{font-size:clamp(34px,4vw,56px);margin-bottom:20px}
+.hero-copy .lead{margin:0 auto 30px}
+@media (min-width:901px){
+ .hero{padding-top:0}
+ .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;max-width:1180px;height:calc(100svh - 93px);min-height:600px;max-height:1000px;align-items:stretch}
+ .hero-copy{grid-column:1;grid-row:1;align-self:center;text-align:left;margin-top:0;padding:24px 0}
+ .hero-copy .eyebrow{justify-content:flex-start}
+ .hero-copy .h1{font-size:clamp(40px,4.3vw,62px)}
+ .hero-copy .lead{margin:0 0 32px}
+ .hero-photo{grid-column:2;grid-row:1;order:0;align-self:end;justify-self:end;width:min(100%,calc((clamp(600px,100svh - 93px,1000px) - 16px)*.748))}
+ .hero-photo::after{top:46%;background:linear-gradient(180deg,rgba(248,249,244,0) 0%,rgba(248,249,244,.6) 40%,rgba(248,249,244,.94) 72%,var(--off) 92%)}
+}
+.head.center{margin-inline:auto;text-align:center}
+.head.center .eyebrow{justify-content:center}.head.center .lead{margin-inline:auto}
+.mapa{position:relative;margin-top:48px;height:clamp(280px,32vw,400px);border-radius:28px;overflow:hidden;border:1px solid var(--gold);background:#fff}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mapa-alt{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;gap:12px}
+.mapa-alt svg{width:40px;height:40px;fill:none;stroke:var(--gold);stroke-width:1.5}
+.rota{display:table;margin:14px auto 0;font-size:14px;color:var(--blue);text-underline-offset:4px;font-weight:600}
+.form{max-width:760px;margin:0 auto;text-align:center;display:grid;gap:30px}
+.form fieldset{border:0;margin:0;padding:0;min-width:0}
+.form legend,.form .campo{display:block;width:100%;text-align:center;font-weight:600;font-size:16.5px;padding:0}
+.form .campo em{font-style:normal;font-weight:400;font-size:13.5px}
+.form small{display:block;font-size:13.5px;margin:6px 0}
+.form input[type=text],.form textarea{display:block;width:100%;margin-top:10px;background:#fff;border:1.5px solid rgba(181,164,92,.35);border-radius:18px 0;padding:14px 18px;font:400 16px var(--sans,inherit);font-family:inherit;color:var(--ink);text-align:center;resize:vertical}
+.form input[type=text]:focus,.form textarea:focus{outline:0;border-color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:10px}
+.chips label{position:relative}.chips input{position:absolute;opacity:0}
+.chips span{display:block;padding:10px 18px;border-radius:99px;background:#fff;border:1px solid rgba(181,164,92,.45);cursor:pointer;font-size:14.5px;transition:background .3s,color .3s}
+.chips input:checked+span{background:var(--blue);border-color:transparent;color:var(--off);font-weight:600}
+.chips input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.msg{background:#fff;border:1px solid rgba(181,164,92,.45);border-radius:22px 22px 6px 22px;padding:20px 24px}
+.msg b{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue)}
+.msg div,.msg p{margin-top:8px;overflow-wrap:anywhere;text-wrap:pretty}
+.form .btn{justify-self:center;width:max-content;max-width:100%;margin:0}
+@media (max-width:1100px){
+   }
+.creds{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0}
+.creds div{border-top:2px solid var(--gold);padding-top:14px;min-width:0}
+.creds b{display:block;font-family:var(--serif);font-weight:400;font-size:21px;color:var(--blue);line-height:1.25;text-transform:uppercase}
+.creds span{display:block;font-size:12.5px;line-height:1.5;margin-top:4px}
+/* faixa */
+.band{overflow:hidden;padding:17px 0;background:var(--goldg);color:var(--ink)}
+.band.blue{background:var(--blue);color:var(--off);border-block:1px solid var(--gold)}
+.track{display:flex;width:max-content;animation:marquee 40s linear infinite}
+.paused .track{animation-play-state:paused}
+.track span{display:flex;padding-right:72px;align-items:center;white-space:nowrap;font-size:12.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.sec{padding:96px 0}
+.head{max-width:760px;margin-bottom:48px}
+.head .h{margin-bottom:20px}
+/* identificação */
+.ident{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:center;margin-bottom:56px}
+.ident .head{margin:0}
+.framed{position:relative;max-width:420px;width:100%;justify-self:center}
+.framed::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);border-radius:220px 220px 0 0}
+.framed img{position:relative;width:100%;border-radius:220px 220px 0 0}
+.recog{list-style:none}
+.recog li{display:grid;grid-template-columns:28px 1fr 1fr;gap:12px 24px;align-items:center;padding:28px 0;border-top:1px solid rgba(181,164,92,.55)}
+.recog li:last-child{border-bottom:1px solid rgba(181,164,92,.55)}
+.arw{width:22px;height:22px;color:var(--gold)}
+.recog h3{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2.2vw,29px);line-height:1.25;color:var(--blue)}
+.recog p{font-size:15px}
+@keyframes nudge{50%{transform:translateX(8px)}}
+.live .arw{animation:nudge 1.5s ease-in-out infinite}
+.closing{font-family:var(--serif);font-size:clamp(23px,2.4vw,31px);line-height:1.4;color:var(--blue);margin-top:40px;max-width:760px;border-left:2px solid var(--gold);padding-left:24px}
+/* bloco azul */
+.blue-sec{background:var(--blue);color:var(--off);position:relative;overflow:hidden}
+.blue-sec p{font-weight:500}
+.blue-sec .h,.blue-sec .eyebrow{color:var(--off)}
+.mark{position:absolute;left:50%;bottom:0;translate:-50% 0;height:calc(100% - 36px);width:auto;max-width:none;opacity:.18;pointer-events:none}
+.look{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.look .h{margin-bottom:26px}
+.look p+p{margin-top:16px}
+.frows{list-style:none}
+.frows li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:30px 0;border-top:1px solid var(--gold)}
+.frows li:last-child{border-bottom:1px solid var(--gold)}
+.frows b{font-family:var(--serif);font-weight:400;font-size:clamp(28px,2.8vw,38px);line-height:1.1}
+.frows small{font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;text-align:right}
+/* dois cards com palavras em movimento */
+.duo{display:grid;grid-template-columns:1fr auto 1fr;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);margin-bottom:56px}
+.role{min-width:0;padding:36px 40px 36px 0}
+.role+.divisor+.role{padding:36px 0 36px 40px}
+.divisor{width:1px;background:var(--gold)}
+.role h3{display:inline-block;font-family:var(--serif);font-weight:400;font-size:clamp(24px,2.2vw,30px);line-height:1.2;color:var(--off);background:var(--blue);padding:9px 24px 10px;border-radius:999px;transform-origin:left center;animation:breath 3.6s ease-in-out infinite}
+.role .kind{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#8a7b36;margin-top:14px}
+.rm{position:relative;margin-top:22px;overflow:hidden;width:100%}
+.rm::before,.rm::after{content:"";position:absolute;top:0;bottom:0;width:8%;z-index:1;pointer-events:none}
+.rm::before{left:0;background:linear-gradient(90deg,var(--off),rgba(248,249,244,0))}
+.rm::after{right:0;background:linear-gradient(270deg,var(--off),rgba(248,249,244,0))}
+.rm-track{display:flex;width:max-content;animation:rmSlide 24s linear infinite}
+.rm.rev .rm-track{animation-name:rmSlideVolta}
+.rm-track ul{display:flex;flex:none;list-style:none}
+.rm-track li{flex:none;white-space:nowrap;margin-right:10px;font-size:15px;padding:10px 18px;border:1px solid var(--gold);border-radius:4px}
+.role>p:last-child{margin-top:22px;max-width:44ch}
+@keyframes rmSlide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes rmSlideVolta{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes breath{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(181,164,92,0)}50%{transform:scale(1.035);box-shadow:0 0 0 5px rgba(181,164,92,.22)}}
+.meet{text-align:center;max-width:980px;margin:0 auto}
+.meet p{font-family:var(--serif);font-size:clamp(36px,4.6vw,60px);line-height:1.22;color:var(--blue);text-wrap:balance}
+.meet p .gold{display:block;margin-top:.25em;text-wrap:balance}
+/* três passos */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.step{border-top:1px solid var(--gold);padding-top:28px}
+.step-h{display:flex;align-items:center;gap:18px;margin-bottom:18px}
+.step .n{flex:none;width:66px;height:66px;border-radius:50%;background:var(--goldg);color:var(--ink);display:grid;place-items:center;font-family:var(--serif);font-size:34px;line-height:1;animation:pulse 2.2s ease-out infinite}
+.steps.off .n{animation-play-state:paused}
+.step h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,2.8vw,34px);color:var(--blue);line-height:1.2;min-width:0}
+.step .q{font-weight:600;font-size:15px;margin-bottom:10px}
+.step p{font-size:15px}
+/* serviço */
+.offer{display:grid;grid-template-columns:.85fr 1.15fr;border:1px solid var(--gold);border-radius:28px;overflow:hidden;background:var(--blue);color:var(--off)}
+.offer .pic{position:relative;min-height:520px}
+.offer .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+.offer .txt{padding:56px 60px;align-self:center}
+.offer .h{color:var(--off);margin-bottom:18px}
+.offer p{font-weight:500}
+.tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:6px;margin-bottom:22px}
+.checks{list-style:none;margin:22px 0 34px;display:grid;gap:10px;font-weight:500;font-size:15px}
+.checks li{display:grid;grid-template-columns:14px 1fr;gap:12px}
+.checks li::before{content:"";width:7px;height:7px;rotate:45deg;background:var(--goldg);margin-top:10px}
+.path-t{font-size:11.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--blue);margin:64px 0 28px}
+.path{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative}
+.path::before{content:"";position:absolute;left:0;right:0;top:7px;height:1px;background:var(--gold)}
+.path li{position:relative;padding-top:38px}
+.path li::before{content:"";position:absolute;left:0;top:0;width:15px;height:15px;border-radius:50%;background:var(--goldg);border:2px solid var(--off);outline:1px solid var(--gold)}
+.path li.in::before{animation:pulse 2.4s ease-out infinite}
+.path b{display:block;font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.25;color:var(--blue);margin-bottom:6px}
+.path span{font-size:14.5px;display:block}
+/* consultório */
+.room{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:center}
+.room .pic img{border-radius:28px;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center bottom}
+.info{list-style:none;margin:30px 0}
+.info li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:18px 0;border-top:1px solid rgba(181,164,92,.55);font-size:15px}
+.info b{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);padding-top:3px}
+/* sobre */
+.soft{border-top:1px solid var(--gold)}
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:84px;align-items:center}
+.arch{position:relative;max-width:430px;width:100%;justify-self:center}
+.arch::before{content:"";position:absolute;inset:-14px -14px 0;border:1px solid var(--gold);border-bottom:0;border-radius:999px 999px 0 0}
+.arch>div{background:var(--blue);border-radius:999px 999px 0 0;overflow:hidden;padding-top:8%}
+.arch img{width:100%}
+.about .h{margin-bottom:22px}
+.about p+p{margin-top:14px}
+.about>.rv{min-width:0}
+/* faq */
+.faq{max-width:880px}
+.faq details{border-top:1px solid rgba(181,164,92,.55)}
+.faq details:last-child{border-bottom:1px solid rgba(181,164,92,.55)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 0;font-weight:600;color:var(--ink);line-height:1.45}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--gold);position:relative}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:9px;top:13.5px;width:10px;height:1px;background:var(--blue);transition:rotate .3s}
+.faq summary i::after{rotate:90deg}
+.faq [open] summary i::after{rotate:0deg}
+.ans{padding:0 0 28px;max-width:68ch}
+.ans .btn{margin-top:20px}
+/* final */
+.final{padding:96px 0 0}
+.final-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:end}
+.final-txt{align-self:center;padding-bottom:96px;text-align:center}
+.final-txt .h{margin-bottom:24px}
+.final-txt p{max-width:500px;margin:0 auto 36px;font-size:17px}
+.final-photo{max-width:410px;width:100%;justify-self:center;border:1px solid var(--gold);border-bottom:0;border-radius:999px 999px 0 0;padding:12px 12px 0}
+.final-photo img{width:100%;aspect-ratio:4/6;object-fit:cover;object-position:center top;border-radius:999px 999px 0 0}
+footer{background:var(--off);padding:64px 0 32px;font-size:14px;border-top:1px solid var(--gold)}
+.foot{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;text-align:center;padding-bottom:40px;border-bottom:1px solid rgba(181,164,92,.55)}
+.foot img{width:230px;margin:0 auto 14px}
+.foot h4{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.foot a{display:block;text-decoration:none;padding:5px 0;overflow-wrap:anywhere}
+.legal{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px;padding-top:26px;font-size:12.5px;text-align:center}
+/* whatsapp */
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:14px;transition:opacity .3s,transform .3s}
+.wa.hide{opacity:0;pointer-events:none;transform:translateY(12px)}
+.wa-av{position:relative;width:64px;height:64px;border-radius:50%;padding:3px;background:var(--goldg);display:block;flex:none}
+.wa-av img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:2px solid var(--off)}
+.wa-badge{position:absolute;right:-4px;bottom:-2px;width:25px;height:25px;border-radius:50%;background:var(--blue);border:2px solid var(--off);display:grid;place-items:center;color:var(--off)}
+.wa-badge svg{width:14px;height:14px}
+.wa-tip{position:relative;background:#fff;padding:11px 14px;border-radius:14px 14px 4px 14px;box-shadow:0 10px 26px -8px rgba(0,0,0,.35);font-size:12px;line-height:1.45}
+.wa-tip a{display:block;text-decoration:none}
+.wa-tip b{display:block;color:var(--blue);font-size:13px}
+.wa-x{position:absolute;left:-9px;top:-9px;width:22px;height:22px;border-radius:50%;border:0;background:var(--ink);color:#fff;cursor:pointer;line-height:1}
+.wa-tip.gone{display:none}
+.wa.early .wa-tip{visibility:hidden}
+.js .rv{opacity:0;transform:translateY(36px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (max-width:1024px){
+ .sec{padding:76px 0}
+ .ident,.look,.room,.about{gap:44px}
+ .recog li{grid-template-columns:28px 1fr}
+ .recog p{grid-column:2}
+ .offer .txt{padding:44px 36px}
+}
+@media (max-width:900px){
+ .ident,.look,.offer,.room,.about,.final-grid{grid-template-columns:minmax(0,1fr)}
+ .hero{padding-top:12px}
+ .hero-grid{--pw:min(100vw - 24px,440px)}
+ .hero-copy{margin-top:calc(var(--pw)*-.52)}
+ .hero-copy .eyebrow{font-size:10.5px}
+ .ident{margin-bottom:40px}
+ .mark{width:calc(100% - 24px);height:auto;max-height:calc(100% - 36px);object-fit:contain;object-position:bottom}
+ .duo{grid-template-columns:1fr;margin-bottom:44px}
+ .divisor{width:auto;height:1px}
+ .role,.role+.divisor+.role{padding:30px 0}
+ .steps{grid-template-columns:1fr;gap:40px}
+ .offer .pic{min-height:0;aspect-ratio:1/1}
+ .path{grid-template-columns:1fr;gap:28px}
+ .path::before{left:7px;right:auto;top:0;bottom:0;width:1px;height:auto}
+ .path li{padding:0 0 0 36px}
+ .final-txt{padding-bottom:0}
+ .foot{grid-template-columns:1fr;gap:30px}
+ .wa.early{opacity:0;pointer-events:none}
+}
+@media (max-width:620px){
+ .wrap{padding:0 20px}
+ .top .wrap{height:76px}
+ .top img{width:196px}
+ .pill{padding:9px 14px;font-size:9.5px;letter-spacing:.1em}
+ .sec{padding:60px 0}
+ .final{padding-top:60px}
+ .btn{display:flex;width:max-content;max-width:100%;margin-inline:auto;padding:13px 22px;font-size:10.5px}
+ .frows li{flex-direction:column;gap:6px;padding:24px 0}
+ .frows small{text-align:left}
+ .offer .txt{padding:34px 24px}
+ .info li{grid-template-columns:1fr;gap:4px}
+ .wa{right:14px;bottom:14px}
+ .wa-av{width:56px;height:56px}
+}
+#sobre .btn{display:flex;width:max-content;max-width:100%;margin-inline:auto}
+@media (max-width:620px){.creds{grid-template-columns:1fr}}
+/* escala única de espaçamento */
+.sec{padding:96px 0}.final{padding-top:96px}
+.eyebrow{margin-bottom:16px}
+.head{margin-bottom:48px}
+.head .h,.about .h,.room .h,.look .h,.offer .h,.final-txt .h{margin-bottom:20px}
+.head .h:last-child{margin-bottom:0}
+.about .btn,.room .btn,.offer .btn{margin-top:32px}
+.final-txt p{margin-bottom:32px}
+.creds{margin:32px 0 0}
+.form{gap:32px}
+.closing{margin-top:48px}
+.duo{margin-bottom:48px}
+.mapa{margin-top:48px}.rota{margin-top:16px}
+.path-t{margin:64px 0 32px}
+.room,.about{gap:72px}
+.faq{margin-inline:auto}
+.room .info{margin:0}
+.offer .txt ul{margin-bottom:0}
+#faq .head{margin-inline:auto;text-align:center}#faq .head .eyebrow{justify-content:center}
+@media (max-width:900px){
+ .room,.about,.look,.ident{gap:40px}
+}
+@media (max-width:620px){
+ .sec{padding:64px 0}.final{padding-top:64px}
+ .head,.duo{margin-bottom:32px}
+ .closing,.mapa{margin-top:32px}
+ .path-t{margin:48px 0 24px}
+ .hero{padding-bottom:0}
+}
+.ident .head{max-width:none}
+.ident .head p{margin-top:16px;max-width:60ch}
+.ident .head p.eyebrow{margin-top:0}
+.ident .head .h:last-child,.ident .head .h{margin-bottom:8px}
+.ident .head .forte{font-family:var(--serif);font-size:clamp(23px,2.2vw,30px);line-height:1.35;color:var(--blue);margin-top:20px;max-width:30em;text-wrap:balance}
+.ident .head .chamada{font-weight:600;color:var(--ink);border-left:2px solid var(--gold);padding-left:16px;margin-top:24px}
+@media (min-width:901px){.ident{grid-template-columns:1fr 1fr;gap:56px}.ident .h2{font-size:clamp(36px,3.4vw,46px)}}
+@media (min-width:1200px){.ident{gap:64px;align-items:stretch}.ident .framed{max-width:none;min-height:480px;margin-bottom:18px}.ident .framed img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:999px 999px 0 0}.ident .framed::before{border-radius:999px 999px 0 0}}
+.track span{padding-right:0}
+.track span::after{content:"";width:0;height:0;margin:0 36px;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:10px solid var(--blue)}
+.band.blue .track span::after{border-bottom-color:#ece77f}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ html{scroll-behavior:auto}
+ .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m0 0-6-6m6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 1 1-4.2 15.04l-.3-.18-3 .87.88-2.92-.2-.31A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.3c-.2 0-.5.07-.76.35-.26.28-1 1-1 2.45 0 1.45 1.05 2.85 1.2 3.05.15.2 2.05 3.28 5.06 4.47 2.5.98 3 .79 3.54.74.54-.05 1.75-.72 2-1.4.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35-.3-.15-1.75-.87-2.02-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.65-.92-2.25-.24-.58-.49-.5-.67-.51h-.57Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+</svg>
+
+
+
+<header class="top"><div class="wrap">
+<a href="#inicio" aria-label="Aline Araújo, psicóloga clínica, início da página"><img src="images/logo-horizontal.webp" width="1040" height="238" alt="Aline Araújo, psicóloga clínica" ></a>
+<a class="pill" href="https://wa.me/5512988282299?text=Ol%C3%A1%2C%20Aline%21%20Vim%20pelo%20site%20e%20quero%20conversar." target="_blank" rel="noopener">Falar comigo</a>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap hero-grid">
+<div class="hero-copy rv">
+<p class="eyebrow">Psicoterapia para&nbsp;mulheres</p>
+<h1 class="h h1">Reconecte-se com a sua própria verdade, <span class="gold">sem pressa e sem&nbsp;cobrança.</span></h1>
+<p class="lead">Sou Aline Araújo, psicóloga clínica. Atendo mulheres em São José dos Campos e também&nbsp;online.</p>
+<a class="btn" href="https://wa.me/5512988282299?text=Ol%C3%A1%2C%20Aline%21%20Vim%20pelo%20site%20e%20quero%20conversar." target="_blank" rel="noopener">Falar com a Aline</a>
+</div>
+<div class="hero-photo rv"><img src="images/foto-topo.webp" width="900" height="1203" alt="Psicóloga Aline Araújo sentada em uma poltrona, sorrindo" fetchpriority="high"></div>
+</div></section>
+<div class="band " aria-hidden="true"><div class="track"><span>Autoestima</span><span>Limites</span><span>Autoconhecimento</span><span>Acolhimento</span><span>Autoestima</span><span>Limites</span><span>Autoconhecimento</span><span>Acolhimento</span><span>Autoestima</span><span>Limites</span><span>Autoconhecimento</span><span>Acolhimento</span><span>Autoestima</span><span>Limites</span><span>Autoconhecimento</span><span>Acolhimento</span><span>Autoestima</span><span>Limites</span><span>Autoconhecimento</span><span>Acolhimento</span><span>Autoestima</span><span>Limites</span><span>Autoconhecimento</span><span>Acolhimento</span></div></div>
+
+<section class="sec" id="reconheca"><div class="wrap">
+<div class="ident">
+<div class="framed rv"><img src="images/foto-ident.webp" width="992" height="1057" alt="Aline Araújo sentada, com expressão pensativa" loading="lazy" decoding="async"></div>
+<div class="head rv"><p class="eyebrow">Talvez você se&nbsp;reconheça</p>
+<h2 class="h h2">Por fora, tudo funciona. <span class="gold">Por dentro,&nbsp;pesa.</span></h2>
+<p class="forte">Você resolve, cuida, responde e segura as pontas. Quase ninguém percebe quanto isso&nbsp;custa.</p>
+<p>A rotina anda: trabalho, casa, família, compromissos. Só que o cansaço não passa com uma noite de sono, a culpa aparece quando você para e fica a sensação de que ainda está devendo alguma&nbsp;coisa.</p>
+<p>Se colocar por último virou tão automático que, às vezes, é difícil dizer do que você mesma&nbsp;precisa.</p>
+<p>Na psicoterapia, você tem um espaço para olhar para isso com calma, entender de onde vem essa cobrança e se reconectar com o que é&nbsp;seu.</p>
+<p class="chamada">Algumas experiências se repetem na vida de muitas mulheres. Veja se alguma delas faz parte dos seus&nbsp;dias.</p></div>
+</div>
+<ul class="recog"><li class="rv"><svg class="arw" aria-hidden="true"><use href="#i-arrow"/></svg><h3>Você dá conta de tudo e de&nbsp;todos.</h3><p>O seu cuidado fica para quando sobrar tempo, e quase nunca&nbsp;sobra.</p></li><li class="rv"><svg class="arw" aria-hidden="true"><use href="#i-arrow"/></svg><h3>Descansar vem com&nbsp;culpa.</h3><p>Mesmo parada, a cabeça segue listando o que ainda falta&nbsp;fazer.</p></li><li class="rv"><svg class="arw" aria-hidden="true"><use href="#i-arrow"/></svg><h3>Dizer não parece difícil&nbsp;demais.</h3><p>Você aceita, se sobrecarrega e depois se cobra por não ter colocado um&nbsp;limite.</p></li><li class="rv"><svg class="arw" aria-hidden="true"><use href="#i-arrow"/></svg><h3>A comparação&nbsp;pesa.</h3><p>A vida das outras parece andar, e a sua autocobrança&nbsp;aumenta.</p></li><li class="rv"><svg class="arw" aria-hidden="true"><use href="#i-arrow"/></svg><h3>Você se colocou em segundo&nbsp;lugar.</h3><p>Entre tantos papéis, já não é simples dizer o que você&nbsp;quer.</p></li></ul>
+<p class="closing rv">Você não precisa esperar tudo desmoronar para olhar para&nbsp;si.</p>
+</div></section>
+
+<section class="sec blue-sec" id="olhar">
+<img src="images/simbolo.webp" width="1000" height="1121" alt="" class="mark" aria-hidden="true" loading="lazy" decoding="async">
+<div class="wrap look">
+<div class="rv"><p class="eyebrow">Um espaço&nbsp;seu</p>
+<h2 class="h h2">Aqui você não precisa dar conta. Pode apenas&nbsp;chegar.</h2>
+<p>Quero oferecer um ambiente aconchegante, em que você sinta conforto para se&nbsp;expressar.</p>
+<p>Antes de tudo vem a confiança. Se fizer sentido para você, seguimos com o processo&nbsp;terapêutico.</p></div>
+<ul class="frows">
+<li class="rv"><b>Escuta</b><small>O que você sente</small></li>
+<li class="rv"><b>Acolhimento</b><small>Sem julgamento</small></li>
+<li class="rv"><b>Autoconhecimento</b><small>O que se repete</small></li>
+<li class="rv"><b>Transformação</b><small>No seu tempo</small></li>
+</ul></div></section>
+
+<section class="sec" id="encontro"><div class="wrap">
+<div class="head rv"><p class="eyebrow">O que entra na&nbsp;conversa</p>
+<h2 class="h h2">O que você sente e <span class="gold">o que você&nbsp;vive.</span></h2></div>
+<div class="duo rv">
+<div class="role">
+<h3>Por&nbsp;dentro</h3>
+<p class="kind">O que você&nbsp;sente</p>
+<div class="rm" role="img" aria-label="Emoções, Pensamentos, Autoestima, Desejos"><div class="rm-track" aria-hidden="true"><ul><li>Emoções</li><li>Pensamentos</li><li>Autoestima</li><li>Desejos</li><li>Emoções</li><li>Pensamentos</li><li>Autoestima</li><li>Desejos</li></ul><ul><li>Emoções</li><li>Pensamentos</li><li>Autoestima</li><li>Desejos</li><li>Emoções</li><li>Pensamentos</li><li>Autoestima</li><li>Desejos</li></ul></div></div>
+<p>O que passa aí dentro e nem sempre ganha nome no meio da&nbsp;correria.</p>
+</div>
+<div class="divisor" aria-hidden="true"></div>
+<div class="role">
+<h3>No dia a&nbsp;dia</h3>
+<p class="kind">O que você&nbsp;vive</p>
+<div class="rm rev" role="img" aria-label="Rotina, Relações, Trabalho, Limites"><div class="rm-track" aria-hidden="true"><ul><li>Rotina</li><li>Relações</li><li>Trabalho</li><li>Limites</li><li>Rotina</li><li>Relações</li><li>Trabalho</li><li>Limites</li></ul><ul><li>Rotina</li><li>Relações</li><li>Trabalho</li><li>Limites</li><li>Rotina</li><li>Relações</li><li>Trabalho</li><li>Limites</li></ul></div></div>
+<p>Como isso aparece nas suas escolhas, nos seus vínculos e na forma de se&nbsp;cuidar.</p>
+</div>
+</div>
+<div class="meet rv"><p>O que pesa por dentro aparece no seu dia. <span class="gold">Na terapia, olhamos para os dois&nbsp;juntos.</span></p></div>
+</div></section>
+
+<section class="sec soft" id="processo"><div class="wrap">
+<div class="head rv"><p class="eyebrow">Três&nbsp;movimentos</p>
+<h2 class="h h2">Acolher, reconectar <span class="gold">e&nbsp;transformar.</span></h2></div>
+<div class="steps">
+<article class="step rv"><div class="step-h"><span class="n">1</span><h3>Acolher</h3></div><p class="q">O que está pesando&nbsp;agora?</p><p>Começamos pelo que você traz, com espaço para falar sem precisar se&nbsp;justificar.</p></article>
+<article class="step rv"><div class="step-h"><span class="n">2</span><h3>Reconectar</h3></div><p class="q">Onde você ficou nisso&nbsp;tudo?</p><p>Olhamos para sentimentos, necessidades e padrões que se&nbsp;repetem.</p></article>
+<article class="step rv"><div class="step-h"><span class="n">3</span><h3>Transformar</h3></div><p class="q">O que faz sentido daqui em&nbsp;diante?</p><p>Com mais clareza, você pensa em novas formas de lidar com a própria&nbsp;vida.</p></article>
+</div></div></section>
+<div class="band blue" aria-hidden="true"><div class="track"><span>Sem&nbsp;pressa</span><span>Sem&nbsp;cobrança</span><span>No seu&nbsp;tempo</span><span>Sem&nbsp;pressa</span><span>Sem&nbsp;cobrança</span><span>No seu&nbsp;tempo</span><span>Sem&nbsp;pressa</span><span>Sem&nbsp;cobrança</span><span>No seu&nbsp;tempo</span><span>Sem&nbsp;pressa</span><span>Sem&nbsp;cobrança</span><span>No seu&nbsp;tempo</span><span>Sem&nbsp;pressa</span><span>Sem&nbsp;cobrança</span><span>No seu&nbsp;tempo</span><span>Sem&nbsp;pressa</span><span>Sem&nbsp;cobrança</span><span>No seu&nbsp;tempo</span></div></div>
+
+<section class="sec" id="psicoterapia"><div class="wrap">
+<div class="offer rv">
+<div class="pic"><img src="images/foto-servico.webp" width="900" height="1072" alt="Aline Araújo lendo um livro de psicologia no consultório" loading="lazy" decoding="async"></div>
+<div class="txt"><span class="tag">Serviço&nbsp;principal</span>
+<h2 class="h h2">Psicoterapia para&nbsp;mulheres</h2>
+<p>Um processo para se conhecer, compreender o que está difícil e cuidar da sua saúde&nbsp;emocional.</p>
+<ul class="checks"><li>Sobrecarga e&nbsp;autocobrança</li><li>Culpa por&nbsp;descansar</li><li>Autoestima e&nbsp;comparação</li><li>Limites nas&nbsp;relações</li></ul>
+<a class="btn btn-gold" href="https://wa.me/5512988282299?text=Ol%C3%A1%2C%20Aline%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20psicoterapia." target="_blank" rel="noopener">Quero começar</a></div>
+</div>
+<p class="path-t rv">O&nbsp;percurso</p>
+<ol class="path">
+<li class="rv"><b>Primeira mensagem</b><span>Você me chama no&nbsp;WhatsApp.</span></li>
+<li class="rv"><b>Combinados</b><span>Definimos horário e formato, presencial ou&nbsp;online.</span></li>
+<li class="rv"><b>Primeiro encontro</b><span>Nos conhecemos e você conta o que te&nbsp;trouxe.</span></li>
+<li class="rv"><b>Sessões</b><span>Se fizer sentido, seguimos com o&nbsp;processo.</span></li>
+</ol>
+</div></section>
+
+<section class="sec soft" id="sobre"><div class="wrap about">
+<div class="arch rv"><div><img src="images/foto-sobre.webp" width="860" height="1130" alt="Psicóloga Aline Araújo de braços cruzados, sorrindo" loading="lazy" decoding="async"></div></div>
+<div class="rv"><p class="eyebrow">Sobre&nbsp;mim</p>
+<h2 class="h h2">Muito prazer, <span class="gold">sou a&nbsp;Aline.</span></h2>
+<p>Sou psicóloga clínica, em São José dos Campos. Meu trabalho é voltado para mulheres, com atenção ao autoconhecimento e à saúde&nbsp;emocional.</p>
+<p>Ajudo mulheres a se reconectarem com a própria verdade, sem pressa e sem&nbsp;cobrança.</p>
+<div class="creds"><div><b>CRP 06/202804</b><span>registro&nbsp;profissional</span></div><div><b>Mulheres</b><span>foco do meu&nbsp;atendimento</span></div><div><b>Presencial e online</b><span>você escolhe o&nbsp;formato</span></div></div>
+<a class="btn" href="https://www.instagram.com/aline.araujo.psicologa/" target="_blank" rel="noopener">Acompanhar no Instagram</a></div>
+</div></section>
+
+<section class="sec soft" id="consultorio"><div class="wrap room">
+<div class="pic rv"><img src="images/foto-consultorio.webp" width="1027" height="1250" alt="Consultório da psicóloga Aline Araújo, com sofá, poltrona e tapete colorido" loading="lazy" decoding="async"></div>
+<div class="rv"><p class="eyebrow">O&nbsp;consultório</p>
+<h2 class="h h2">Um lugar para falar <span class="gold">com&nbsp;calma.</span></h2>
+<ul class="info">
+<li><b>Presencial</b><span>Rua dos Lírios, 529, Jardim Motorama<br>São José dos Campos,&nbsp;SP</span></li>
+<li><b>Online</b><span>Por chamada de vídeo, de onde você estiver com&nbsp;privacidade.</span></li>
+</ul>
+<a class="btn" href="https://wa.me/5512988282299?text=Ol%C3%A1%2C%20Aline%21%20Quero%20saber%20sobre%20os%20hor%C3%A1rios%20de%20atendimento." target="_blank" rel="noopener">Agendar uma conversa</a></div>
+</div>
+<div class="wrap"><div class="mapa rv">
+<div class="mapa-alt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 10-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><p>Rua dos Lírios, 529, Jardim Motorama<br>São José dos Campos,&nbsp;SP</p></div>
+<iframe src="https://maps.google.com/maps?q=Rua%20dos%20L%C3%ADrios%2C%20529%2C%20Jardim%20Motorama%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20-%20SP&amp;z=16&amp;output=embed" title="Mapa do consultório" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div><a class="rota" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20dos%20L%C3%ADrios%2C%20529%2C%20Jardim%20Motorama%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20-%20SP" target="_blank" rel="noopener">Abrir no Google Maps</a></div></section>
+
+<section class="sec" id="agendar"><div class="wrap">
+<div class="head center rv"><p class="eyebrow">Agendamento</p><h2 class="h h2">Vamos marcar <span class="gold">o seu&nbsp;horário?</span></h2><p class="lead">Responda rapidinho e a mensagem chega pronta no&nbsp;WhatsApp.</p></div>
+<form id="form" class="form rv">
+<label class="campo">Nome<input id="nome" type="text" autocomplete="name" placeholder="Como posso te chamar?"></label>
+<fieldset><legend>O que você quer cuidar?</legend><small>Pode marcar mais de uma opção.</small><div class="chips"><label><input type="checkbox" name="c" value="Sobrecarga"><span>Sobrecarga</span></label><label><input type="checkbox" name="c" value="Autocobrança"><span>Autocobrança</span></label><label><input type="checkbox" name="c" value="Culpa por descansar"><span>Culpa por&nbsp;descansar</span></label><label><input type="checkbox" name="c" value="Autoestima"><span>Autoestima</span></label><label><input type="checkbox" name="c" value="Limites"><span>Limites</span></label><label><input type="checkbox" name="c" value="Relacionamentos"><span>Relacionamentos</span></label><label><input type="checkbox" name="c" value="Autoconhecimento"><span>Autoconhecimento</span></label><label><input type="checkbox" name="c" value="Não sei explicar"><span>Não sei&nbsp;explicar</span></label></div></fieldset>
+<fieldset><legend>Formato</legend><div class="chips"><label><input type="radio" name="f" value="Presencial"><span>Presencial</span></label><label><input type="radio" name="f" value="Online"><span>Online</span></label></div></fieldset>
+<fieldset><legend>Período de preferência</legend><small>O dia e o horário são combinados pelo WhatsApp.</small><div class="chips"><label><input type="radio" name="p" value="Manhã"><span>Manhã</span></label><label><input type="radio" name="p" value="Tarde"><span>Tarde</span></label><label><input type="radio" name="p" value="Noite"><span>Noite</span></label></div></fieldset>
+<label class="campo">Algo mais? <em>(opcional)</em><textarea id="obs" rows="3"></textarea></label>
+<div class="msg"><b>Sua mensagem</b><div id="msg" aria-live="polite"></div></div>
+<a class="btn" id="enviar" href="https://wa.me/5512988282299?text=Ol%C3%A1%2C%20Aline%21%20Vim%20pelo%20site%20e%20quero%20conversar." target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+</form></div></section>
+<section class="sec soft" id="faq"><div class="wrap">
+<div class="head rv"><p class="eyebrow">Perguntas&nbsp;frequentes</p><h2 class="h h2">Antes de&nbsp;começar</h2></div>
+<div class="faq rv"><details><summary>Para quem é a&nbsp;psicoterapia?<i aria-hidden="true"></i></summary><div class="ans">Atendo mulheres que querem cuidar da saúde emocional, se conhecer melhor e se reconectar com o que sentem e&nbsp;desejam.</div></details><details><summary>Como&nbsp;começar?<i aria-hidden="true"></i></summary><div class="ans">O primeiro passo é uma mensagem no WhatsApp. Ali conversamos sobre horários e&nbsp;formato.</div></details><details><summary>Preciso saber o que dizer na primeira&nbsp;sessão?<i aria-hidden="true"></i></summary><div class="ans">Não. Você não precisa chegar com tudo organizado. O processo acontece no seu&nbsp;tempo.</div></details><details><summary>O atendimento é online ou&nbsp;presencial?<i aria-hidden="true"></i></summary><div class="ans">Os dois. O presencial acontece em São José dos Campos, e o online é feito por chamada de&nbsp;vídeo.</div></details><details><summary>Preciso ter um problema definido para&nbsp;começar?<i aria-hidden="true"></i></summary><div class="ans">Não. Você pode chegar com um incômodo, uma dúvida ou a vontade de se conhecer&nbsp;melhor.</div></details><details><summary>Quais temas podem ser&nbsp;trabalhados?<i aria-hidden="true"></i></summary><div class="ans">Sobrecarga, autocobrança, culpa por descansar, autoestima, comparação, limites e autoconhecimento, entre outros que você&nbsp;trouxer.</div></details><details><summary>Como saber se é hora de procurar uma&nbsp;psicóloga?<i aria-hidden="true"></i></summary><div class="ans">Quando o que você sente começa a pesar na rotina, nas relações ou no trabalho, ou quando você quer se entender&nbsp;melhor.</div></details><details><summary>O que eu falo na sessão é&nbsp;sigiloso?<i aria-hidden="true"></i></summary><div class="ans">Sim. O sigilo é um dever da psicóloga, previsto no Código de Ética&nbsp;Profissional.</div></details><details><summary>Do que eu preciso para a sessão&nbsp;online?<i aria-hidden="true"></i></summary><div class="ans">De internet estável e um lugar reservado, onde você possa falar com tranquilidade. Fones de ouvido&nbsp;ajudam.</div></details><details><summary>Qual é o valor da&nbsp;sessão?<i aria-hidden="true"></i></summary><div class="ans">Chame no WhatsApp para saber sobre valores e horários disponíveis.<br><a class="btn" href="https://wa.me/5512988282299?text=Ol%C3%A1%2C%20Aline%21%20Quero%20saber%20sobre%20valores%20e%20hor%C3%A1rios%20da%20psicoterapia." target="_blank" rel="noopener">Perguntar no WhatsApp</a></div></details></div>
+</div></section>
+
+<section class="final blue-sec" id="contato"><div class="wrap final-grid rv">
+<div class="final-txt"><h2 class="h h2">Você também pode ser&nbsp;cuidada.</h2>
+<p>Se quiser conversar sobre o momento que está vivendo, me chame. Começamos por onde você&nbsp;conseguir.</p>
+<a class="btn btn-gold" href="https://wa.me/5512988282299?text=Ol%C3%A1%2C%20Aline%21%20Vim%20pelo%20site%20e%20quero%20conversar." target="_blank" rel="noopener">Falar com a Aline</a></div>
+<div class="final-photo"><img src="images/foto-final.webp" width="700" height="1240" alt="Aline Araújo sorrindo, segurando um livro" loading="lazy" decoding="async"></div>
+</div></section>
+</main>
+<footer id="rodape"><div class="wrap">
+<div class="foot">
+<div><img src="images/logo-horizontal.webp" width="1040" height="238" alt="Aline Araújo, psicóloga clínica" loading="lazy" decoding="async"><p>Psicóloga Clínica · CRP&nbsp;06/202804</p></div>
+<div><h4>Contato</h4><a href="https://wa.me/5512988282299?text=Ol%C3%A1%2C%20Aline%21%20Vim%20pelo%20site%20e%20quero%20conversar." target="_blank" rel="noopener">WhatsApp (12) 98828-2299</a><a href="https://www.instagram.com/aline.araujo.psicologa/" target="_blank" rel="noopener">@aline.araujo.psicologa</a><a href="mailto:alinearaujopsicologa10@gmail.com">alinearaujopsicologa10@gmail.com</a></div>
+<div><h4>Atendimento</h4><p>Rua dos Lírios, 529, Jardim Motorama<br>São José dos Campos, SP<br>Presencial e&nbsp;online</p></div>
+</div>
+<div class="legal"><span>© 2026 Aline Araújo. Todos os direitos&nbsp;reservados.</span><span>Site por <a href="https://www.instagram.com/melri_siragusa/" target="_blank" rel="noopener">Melri Siragusa Designer</a></span></div>
+</div></footer>
+<div class="wa early" id="wa">
+<div class="wa-tip" id="watip"><button type="button" class="wa-x" id="wax" aria-label="Fechar mensagem">×</button><a href="https://wa.me/5512988282299?text=Ol%C3%A1%2C%20Aline%21%20Vim%20pelo%20site%20e%20quero%20conversar." target="_blank" rel="noopener"><b>Olá, tudo bem?</b>Fale com a Aline</a></div>
+<a class="wa-av" href="https://wa.me/5512988282299?text=Ol%C3%A1%2C%20Aline%21%20Vim%20pelo%20site%20e%20quero%20conversar." target="_blank" rel="noopener" aria-label="Falar com a Aline no WhatsApp"><img src="images/avatar.webp" width="176" height="176" alt="" loading="lazy" decoding="async"><span class="wa-badge" aria-hidden="true"><svg aria-hidden="true"><use href="#i-wa"/></svg></span></a>
+</div>
+
+<script>
+(function(){
+var d=document,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,io='IntersectionObserver' in window;
+function watch(sel,fn,opt){d.querySelectorAll(sel).forEach(function(el){
+ if(!io){fn(el,true);return}
+ new IntersectionObserver(function(e){fn(el,e[0].isIntersecting)},opt||{}).observe(el)})}
+// cada título, parágrafo e item entra sozinho na rolagem
+if(io&&!reduce){d.querySelectorAll('.ident .head,.head,.about>.rv,.room>.rv,.final-txt,.meet,.hero-copy,.duo,.form,.offer .txt,.look>div:first-child').forEach(function(g){g.classList.remove('rv');[].forEach.call(g.children,function(c){c.classList.add('rv')})});
+d.querySelectorAll('.faq details,.info li,.foot>div').forEach(function(c){c.classList.add('rv')})}
+var rv=d.querySelectorAll('.rv');
+if(!io||reduce){rv.forEach(function(e){e.classList.add('in')})}else{
+ var o=new IntersectionObserver(function(en){var n=0;en.forEach(function(x){if(!x.isIntersecting)return;var t=x.target;t.style.transitionDelay=(n++*.2)+'s';t.classList.add('in');o.unobserve(t);setTimeout(function(){t.style.transitionDelay=''},3000)})},{threshold:.12});
+ rv.forEach(function(e){o.observe(e)})}
+watch('.recog li',function(el,v){el.classList.toggle('live',v)});
+watch('.steps',function(el,v){el.classList.toggle('off',!v)});
+d.addEventListener('securitypolicyviolation',function(e){if(/frame/.test(e.violatedDirective)){var f=d.querySelector('.mapa iframe');if(f)f.remove()}});
+var fm=d.getElementById('form');
+function v(n){return [].map.call(fm.querySelectorAll('input[name='+n+']:checked'),function(i){return i.value.toLowerCase()})}
+function up(){var n=d.getElementById('nome').value.trim(),c=v('c'),f=v('f')[0],p=v('p')[0],o=d.getElementById('obs').value.trim();
+var t='Olá, Aline! Vim pelo site. Meu nome é '+(n||'(seu nome)')+'.';
+if(c.length)t+=' Quero cuidar de: '+c.join(', ')+'.';
+if(f||p)t+=' Prefiro atendimento'+(f?' '+f:'')+(p?' no período da '+p:'')+'.';
+if(o)t+=' '+o;
+d.getElementById('msg').textContent=t;d.getElementById('enviar').href='https://wa.me/5512988282299?text='+encodeURIComponent(t)}
+fm.addEventListener('input',up);fm.addEventListener('change',up);fm.addEventListener('submit',function(e){e.preventDefault()});
+fm.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.tagName==='INPUT')e.preventDefault()});up();
+watch('.band',function(el,v){el.classList.toggle('paused',!v)});
+if(!reduce)watch('.btn,.pill',function(el,v){el.classList.toggle('pulse',v)},{threshold:.3});
+var wa=d.getElementById('wa'),hero=d.getElementById('inicio');
+function early(){wa.classList.toggle('early',scrollY<hero.offsetHeight*.6)}
+early();addEventListener('scroll',early,{passive:true});
+watch('#rodape',function(el,v){wa.classList.toggle('hide',v)});
+d.getElementById('wax').addEventListener('click',function(){d.getElementById('watip').classList.add('gone')});
+})();
+</script>
+</body>
+</html>
